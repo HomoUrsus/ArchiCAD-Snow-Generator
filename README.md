@@ -1,6 +1,6 @@
 # ❄️ ArchiCAD-Snow-Generator
 
-A Python-based procedural 3D snow generator for architectural visualization in ArchiCAD 25.
+A Python-based procedural 3D snow generator for architectural visualization in ArchiCAD 25. 99% AI.
 
 Generate realistic snow geometry for roofs, terraces, porches, gardens, yards, and pathways using existing STL models. The generated snow is exported as a separate 3D mesh without modifying the original architecture.
 
